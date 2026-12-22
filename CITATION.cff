@@ -1,0 +1,22 @@
+
+cff-version: 1.2.0
+message: "If you use Neuraloom in your research, please cite this software."
+type: software
+title: "Neuraloom: a geometry-constrained dentate gyrus connectivity simulator"
+authors:
+  - family-names: "Baghizadeh Hosseini"
+    given-names: "Khashayar"
+  - family-names: "Clusella"
+    given-names: "Pau"
+  - family-names: "Dierssen"
+    given-names: "Mara"
+version: "1.0.0"
+license: GPL-3.0-only
+repository-code: "https://github.com/Khashayar-Baghizadeh/Neuraloom"
+keywords:
+  - computational neuroscience
+  - dentate gyrus
+  - hippocampus
+  - neuronal connectivity
+  - Rust
+
